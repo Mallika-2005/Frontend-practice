@@ -1,0 +1,44 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+:root{
+    --primary-text-color: rgb(227, 0, 0);
+    --secondary-text-color: rgb(38, 182, 219);
+    --card-backgroung-color: #fff;
+    --parent-backg-color: #eee;  
+       
+}
+.container{
+    padding: 45px;
+    min-height: 100vh;
+}
+h1{
+    /* background-color:aqua  */
+     color:var(--primary-text-color); 
+    padding: 20px;
+    margin: 20px;
+}
+.box{
+    padding: 20px;
+    /* --backg-color:red; */
+    background-color: var(--card-backgroung-color);
+    border-radius: 5%;
+}
+.box p{
+    color: var(--secondary-text-color);
+}
+h2{
+    /* background-color:var(--backg-color); */
+    color:var(--primary-text-color);
+}
+h4{
+    padding: 60px;
+     color:var(--primary-text-color);
+}
+@media(max-width:600px){
+    .container{
+        padding: 10px;
+    }
+}

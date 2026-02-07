@@ -1,0 +1,17 @@
+
+*{
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+}
+.box2{
+  padding: 60px;
+}
+div{
+  border: 1px solid rgb(34, 37, 34);
+  padding: 35px 45px 40px 30px;
+  margin: 25px 40px 60px 35px;
+  width: 550px;
+  height: 450px;
+  margin-left: auto;
+}

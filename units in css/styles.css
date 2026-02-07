@@ -1,0 +1,15 @@
+main{
+    border: 8px dashed rgb(231, 48, 48);
+    /* border-radius: 5%; */
+    /* width: 50%; */
+    /* %,vw(view width,vh(view height),px(pixxels),em,rem */
+    width: 50vw;     
+}
+section{
+    border: 4px dotted green;
+    height: 150vh;
+    width: 70vw;
+}
+h2{
+    font-size: large;
+}

@@ -1,0 +1,25 @@
+body{
+    background-color: aqua;
+}
+@media(orientation: portrait){
+    body{
+        background-color: rgb(4, 0, 255);
+    }
+}
+
+@media(width<=500px){
+    body{
+        background-color: brown;
+    }
+}
+@media(width<=300px){
+    body{
+        background-color: rgb(87, 42, 165);
+    }
+}
+@media(max-width:500px) and ( min-width:300px){
+    body{
+        background-color: rgb(218, 4, 175);
+    }
+}
+

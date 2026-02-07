@@ -1,0 +1,64 @@
+/* 
+selecter syntax
+selectertype{
+       propertykey: propertyvalue;
+ } 
+       */
+       /* 1.element selectrer */
+       /* p{
+       color: red;
+  }
+       
+ h2{
+    color: white;
+    background-color: black;
+ } */
+ /* 2.ID Selecter */
+/* #pId{
+    color: brown;
+
+ }
+#P1Id {
+
+} */
+ /* #pId,#p1Id,.highlighter,p{
+    color: brown;
+    font-family: cursive;
+
+ }
+ /* 3.class selecter */
+/* .highlighter{
+   background-color: rgb(138, 165, 42);
+}
+.headingstyles{
+   font-size: larger;
+   background-color: blue;
+} */ 
+ /* 4.Nested selectrer */
+ /* specificity order
+ >>ID>>CLASS>>ELEMENTER */
+/* #P1Id{
+   color: darkred;
+}
+.headingstyles{
+   color: chocolate;
+}
+/* #nestedId{
+   color: aqua;
+} */ 
+ /* p{
+   color: blue;
+ }
+.nestedClass{
+   color: brown;
+} */
+/* 5.universal selecter */
+/* *{
+   font-family: 'Courier New', Courier, monospace;
+   color: blue;
+} */
+ /* 5.descenent selecter */
+ /* #descsel p{
+   color: brown;
+ } */
+  

@@ -1,0 +1,9 @@
+h1{
+    color: chocolate;
+    background-color: rgb(24, 24, 24);
+    text-align: justify;
+    text-decoration: line-through;
+    text-decoration-style: wavy;
+    text-decoration-color: blue;
+font-family:'Courier New', Courier, monospace;
+}

@@ -1,0 +1,41 @@
+.container{
+
+    width: 650px;
+    height: 400px;
+    background-color: aqua;
+    ;
+}
+.box{
+    width: 100px;
+    height: 100px;
+    color: white;
+}
+.static{
+    position: static;
+    background-color: black;
+}
+.rel{
+    position: relative;
+    width: 150px;
+    top: 50px;
+    left: 50px;
+    background-color: brown;
+}
+.abs{ 
+    background-color: greenyellow;
+}
+.fix{
+    position: fixed;
+    background-color: rgb(15, 14, 14);
+    right: 50px;
+    
+}
+.sti{
+    position: sticky;
+
+    background-color: rgb(255, 0, 0);
+}
+.blankspace{
+    height:00vh;
+
+}
